@@ -27,7 +27,7 @@ The research is structured progressively and includes 4 main stages:
 4. **Income Stratification:** Isolating income brackets (1.0 to 8.0) and running Chi-Square tests and multiple regressions within each layer. The results of this stage prove the shifting dynamics of predictors between lower-income and higher-income populations.
 
 ## 📂 Repository Structure
-* `data/` - A folder designated for the original dataset (the CDC BRFSS file). *Please note: The file is not uploaded to GitHub due to its large size.*
+* `brfss_dataset.zip` - The compressed original dataset (CDC BRFSS survey data). **Please extract this zip file before running the notebooks.**
 * `notebooks/` - Jupyter Notebooks containing the full research code, data cleaning processes, and the execution of the statistical tests.
 * `images/` - Output folder storing all 21 comparisons, OLS tables, and ROC curves.
 * `report/` - LaTeX files for the final comprehensive research report.
@@ -35,4 +35,4 @@ The research is structured progressively and includes 4 main stages:
 ## 🚀 How to Run
 1. Clone the repository to your local environment:
    ```bash
-   git clone [https://github.com/your-username/statistical-theory-project.git](https://github.com/your-username/statistical-theory-project.git)
+   git clone [https://github.com/YuvalNerson/stat-theory-final-project.git](https://github.com/YuvalNerson/stat-theory-final-project.git)
