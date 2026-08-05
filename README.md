@@ -36,3 +36,6 @@ The research is structured progressively and includes 4 main stages:
 1. Clone the repository to your local environment:
    ```bash
    git clone https://github.com/YuvalNerson/stat-theory-final-project.git
+2. Install the required dependencies:
+   ```bash
+   pip install pandas numpy scikit-learn statsmodels matplotlib seaborn
