@@ -1,38 +1,38 @@
-# אסטרטגיית פילוח סוציו-אקונומי וגורמי סיכון באורח חיים 📊
-**ניתוח סטטיסטי של חסמי נגישות לרפואה באמצעות נתוני CDC BRFSS**
+# Socio-Economic Stratification and Lifestyle Risk Factors 📊
+**Statistical Analysis of Healthcare Access Barriers using CDC BRFSS Data**
 
-עבודת גמר בקורס תאוריה סטטיסטית.
+Final project for the Statistical Theory course.
 
-## 👥 צוות הפרויקט
-* **נתן לרנר** 
-* **יובל נרסון**
+## 👥 Project Team
+* **Natan Lerner** 
+* **Yuval Nerson**
 
-## 📝 תקציר (Overview)
-פרויקט זה מנתח את הקשר המורכב שבין גורמי סיכון באורח חיים (כגון עישון, היעדר פעילות גופנית ומדדי סטרס נפשי) לבין קיומם של חסמים כלכליים בגישה לטיפול רפואי (`NoDocbcCost`). הניתוח מתבסס על נתוני סקר ה-CDC BRFSS. 
+## 📝 Overview
+This project analyzes the complex relationship between lifestyle risk factors (such as smoking, physical inactivity, and mental stress indicators) and the existence of financial barriers to accessing medical care (`NoDocbcCost`). The analysis is based on the CDC BRFSS survey data. 
 
-מטרת המחקר היא לנטרל את רמת ההכנסה כמשתנה מתערב (Confounder) באמצעות פילוח קפדני לקבוצות (Stratification), ולהשתמש בכלים מתקדמים מהתאוריה הסטטיסטית כדי לבחון מובהקות ולהוכיח כי אורח החיים משפיע באופן עצמאי על חסמי נגישות, גם בקרב שכבות סוציו-אקונומיות מבוססות.
+The goal of the research is to neutralize income level as a confounding variable through strict stratification. By utilizing advanced tools from statistical theory, we aim to test significance and demonstrate that lifestyle independently impacts healthcare accessibility, even among established, higher socio-economic strata.
 
-## 🛠️ טכנולוגיות וספריות (Tech Stack)
-הפרויקט נכתב ב-Python ומשתמש בספריות הבאות לניתוח ולמידול:
-* `pandas`, `numpy` - עיבוד נתונים וניקוי.
-* `statsmodels` - מודלי רגרסיה מרובה (OLS), בדיקת היפותיזות ומובהקות של איברי אינטראקציה.
-* `scikit-learn` - בניית מודל קלאסיפיקציה (Logistic Regression), חישוב מדדי ROC-AUC, Precision, Recall.
-* `matplotlib`, `seaborn` - ויזואליזציה וגרפים.
+## 🛠️ Tech Stack
+The project is written in Python and uses the following libraries for analysis and modeling:
+* `pandas`, `numpy` - Data processing and cleaning.
+* `statsmodels` - Multiple Linear Regression (OLS) models, hypothesis testing, and significance of interaction terms.
+* `scikit-learn` - Building classification models (Logistic Regression), calculating evaluation metrics (ROC-AUC, Precision, Recall).
+* `matplotlib`, `seaborn` - Data visualization and plotting.
 
-## 🔬 מתודולוגיה ומסע הנתונים (Data Journey)
-המחקר בנוי בצורה מדורגת הכוללת 4 שלבים מרכזיים:
-1. **אנליזה מקדימה (EDA):** הפקת 21 השוואות חתך לאימות קשרים בסיסיים בין המדדים הפיזיולוגיים, הסטרס הנפשי ואורח החיים.
-2. **אינטראקציות ומודלי חיזוי:** הוכחת אפקט סינרגטי מובהק בין עישון לפעילות גופנית על מדד ה-BMI באמצעות מודל OLS, ואימון רגרסיה לוגיסטית לזיהוי קבוצות סיכון.
-3. **השוואות מרובות (Post-Hoc):** ביצוע מבחן Tukey's HSD לבחינת ההבדלים המובהקים ברמות הסטרס בין כל זוגות ההכנסה האפשריים, תוך בקרת FWER.
-4. **פילוח הכנסה (Stratification):** בידוד שכבות ההכנסה (1.0 עד 8.0) והרצת מבחני חי-בריבוע ורגרסיות מרובות בתוך כל שכבה. תוצאות שלב זה מוכיחות את הדינמיקה המשתנה של המנבאים בין שכבות עניות למבוססות.
+## 🔬 Methodology & Data Journey
+The research is structured progressively and includes 4 main stages:
+1. **Exploratory Data Analysis (EDA):** Generating 21 cross-sectional comparisons to verify basic relationships between physiological metrics, mental stress, and lifestyle.
+2. **Interactions and Predictive Modeling:** Proving a significant synergistic effect between smoking and physical activity on BMI using an OLS model, and training a logistic regression model to identify risk groups.
+3. **Multiple Comparisons (Post-Hoc):** Performing Tukey's HSD test to examine significant differences in stress levels between all possible income pairs, while controlling the Family-Wise Error Rate (FWER).
+4. **Income Stratification:** Isolating income brackets (1.0 to 8.0) and running Chi-Square tests and multiple regressions within each layer. The results of this stage prove the shifting dynamics of predictors between lower-income and higher-income populations.
 
-## 📂 מבנה המאגר (Repository Structure)
-* `data/` - תיקייה המיועדת למסד הנתונים המקורי (קובץ ה-BRFSS מה-CDC). *שימו לב: הקובץ לא עולה לגיטהאב עקב גודלו.*
-* `notebooks/` - מחברות Jupyter הכוללות את קוד המחקר המלא, ניקוי הנתונים והרצת המבחנים הסטטיסטיים.
-* `images/` - תיקיית הפלטים השומרת את כל 21 ההשוואות, טבלאות ה-OLS, ועקומות ה-ROC.
-* `report/` - קבצי ה-LaTeX של דוח המחקר המלא.
+## 📂 Repository Structure
+* `data/` - A folder designated for the original dataset (the CDC BRFSS file). *Please note: The file is not uploaded to GitHub due to its large size.*
+* `notebooks/` - Jupyter Notebooks containing the full research code, data cleaning processes, and the execution of the statistical tests.
+* `images/` - Output folder storing all 21 comparisons, OLS tables, and ROC curves.
+* `report/` - LaTeX files for the final comprehensive research report.
 
-## 🚀 הוראות הרצה (How to Run)
-1. שכפלו את המאגר לסביבה המקומית שלכם:
+## 🚀 How to Run
+1. Clone the repository to your local environment:
    ```bash
    git clone [https://github.com/your-username/statistical-theory-project.git](https://github.com/your-username/statistical-theory-project.git)
