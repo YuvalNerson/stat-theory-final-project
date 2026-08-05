@@ -35,4 +35,4 @@ The research is structured progressively and includes 4 main stages:
 ## 🚀 How to Run
 1. Clone the repository to your local environment:
    ```bash
-   git clone [https://github.com/YuvalNerson/stat-theory-final-project.git](https://github.com/YuvalNerson/stat-theory-final-project.git)
+   git clone https://github.com/YuvalNerson/stat-theory-final-project.git
